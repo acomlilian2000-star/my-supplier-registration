@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supplier Registration</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <h1>Nyondo Stock supplier Form</h1>
+    <div class="container">
+      <div class="sidebar">
+        <div><a href="#">Basic Supplier Information</a></div>
+        <div><a href="#">Business &Legal Details</a></div>
+        <div><a href="#">Products Supplied</a></div>
+        <div><a href="#">Payment & Banking Details</a></div>
+        <div><a href="#">Delivery &Logistics</a></div>
+        <div><a href="#">Documents Upload</a></div>
+        <div><a href="#">Refrences</a></div>
+        <div><a href="#">Agreement &Declaration</a></div>
+      </div>
+      <div class="content">
+        <form action="">
+          <!-- section -->
+          <section>
+            <h2>1.Basic Supplier Information</h2>
+            <div class="input-container">
+              <label> Company/Supplier name</label>
+              <input
+                type="text"
+                placeholder="Enter the Company Name"
+                required
+              /><br />
+              <label>Contact Person</label>
+              <input
+                type="text"
+                placeholder="Enter Contact Person"
+                required
+              /><br />
+              <label>Phone Number</label>
+              <input
+                type="tel"
+                placeholder="Enter Phone Number"
+                required
+              /><br />
+              <label>Email</label>
+              <input type="text" name="Email" /><br />
+              <label> Physical Address</label>
+              <textarea name="Address"></textarea>
+            </div>
+          </section>
+          <section>
+            <h2>1.Business & Legal details</h2>
+            <div class="input-container">
+              <label> Type of Business</label>
+              <select name="" id="">
+                <option value="">select type of business</option>
+                <option value="1">Manufacturer</option>
+                <option value="2">Distributor</option>
+                <option value="3">Wholesaler</option>
+                <option value="4">Retailer</option></select
+              ><br />
+              <label for="registrationnumber"
+                >Business Registration Number</label
+              >
+              <input type="text" id="registration-number" /><br />
+              <label>Tax Identification Number</label>
+              <input type="text" id="tin" /><br />
+              <label>Years in Business</label>
+              <input type="number" id="years-business" /><br />
+            </div>
+          </section>
+          <section>
+            <h2>Products Supplied</h2>
+            <div class="input-container">
+              <label>Products Supplied</label>
+              <select name="" id="">
+                <option value="">select products supplied</option>
+                <option value="1">Cement</option>
+                <option value="2">Steel/Iron rods</option>
+                <option value="3">Paint</option>
+                <option value="4">Electrical materials</option>
+                <option value="5">Plumbing materials</option>
+                <option value="6">Tools & Equipments</option>
+              </select>
+              <label> Other Products</label>
+              <input type="text" id="other-product" />
+            </div>
+          </section>
+          <section>
+            <h2>Payment Details</h2>
+            <div class="input-container">
+              <label for="preferedmethod"> Prefered Payment Method</label>
+              <select name="payment_method">
+                <option>Bank Transfer</option>
+                <option>Mobile Money</option>
+                <option>Cash</option>
+              </select>
+
+              <label>Bank Name</label>
+              <input type="text" id="bank_name" />
+
+              <label>Account Name</label>
+              <input type="text" id="account_name" />
+
+              <label>Account Number</label>
+              <input type="text" id="account_number" />
+
+              <label>Mobile Money Number</label>
+              <input type="text" id="mobile_money" />
+            </div>
+          </section>
+          <section>
+            <h2>Delivery information</h2>
+            <div class="input-container">
+              <label>Delivery Method</label>
+              <select name="delivery_method">
+                <option>Supplier Delivers</option>
+                <option>Pickup from Supplier</option>
+              </select>
+
+              <label>Delivery Coverage Area</label>
+              <input type="text" id="delivery_area" />
+
+              <label>Average Delivery Time</label>
+              <input type="text" id="delivery_time" />
+            </div>
+          </section>
+          <section>
+            <h2>Document Upload</h2>
+            <div class="input-container">
+              <label>Trading License</label>
+              <input type="file" id="trading_license" />
+
+              <label>Tax Certificate</label>
+              <input type="file" id="tax_certificate" />
+
+              <label>Company Registration Certificate</label>
+              <input type="file" id="registration_certificate" />
+            </div>
+          </section>
+          <section>
+            <h2>Agreement</h2>
+            <div class="input-container">
+              <input type="checkbox" required />
+              I confirm that the information provided is correct.
+            </div>
+          </section>
+          <button type="submit">Register Supplier</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

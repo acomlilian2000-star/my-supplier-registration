@@ -1,0 +1,108 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page title */
+h1{
+    text-align:center;
+    margin:20px 0;
+}
+
+/* Main layout */
+.container{
+    display:flex;
+    width:90%;
+    margin:auto;
+}
+
+/* Sidebar */
+.sidebar{
+    width:25%;
+    background:#2c3e50;
+    padding:20px;
+    height:100vh;
+}
+
+.sidebar div{
+    margin-bottom:15px;
+}
+
+.sidebar a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    display:block;
+}
+
+.sidebar a:hover{
+    background:#34495e;
+    padding:5px;
+    border-radius:20px;
+}
+
+/* Content area */
+.content{
+    width:75%;
+    padding:20px;
+    background:#f4f4f4;
+}
+
+/* Sections */
+section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:6px;
+    box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+section h2{
+    margin-bottom:15px;
+    color:#333;
+}
+
+/* Form container */
+.input-container{
+    display:flex;
+    flex-direction:column;
+}
+
+/* Labels */
+label{
+    margin-top:10px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+/* Inputs */
+input, select, textarea{
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:4px;
+    width:100%;
+}
+
+/* Textarea */
+textarea{
+    height:80px;
+    resize:vertical;
+}
+
+/* Submit button */
+button{
+    background:#27ae60;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#219150;
+}
